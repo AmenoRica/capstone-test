@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=New+Rocker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chiron+Sung+HK:ital,wght@0,200..900;1,200..900&family=New+Rocker&display=swap');
+
+html {
+    scroll-behavior: smooth;
+    word-break: keep-all;
+}
+
+body {
+    background-color: #11111b;
+
+    background-image: conic-gradient(#313244 25%,
+            transparent 0 50%,
+            #313244 0 75%,
+            transparent 0);
+
+    background-size: 250px 250px;
+
+    color: #cdd6f4;
+    font-family: "Pretendard";
+}
+
+#content {
+    background-color: #1e1e2e;
+    width: 750px;
+    margin: 0px auto;
+    padding: 30px 30px;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    line-height: 10px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    font-family: "Chiron Sung HK";
+}
+
+#crown {
+    transform: translateX(200px) translateY(15px) rotate(30deg);
+}
+
+h1 {
+    color: #cdd6f4;
+    font-size: 80px;
+    text-align: center;
+    font-family: "New Rocker", serif;
+    font-weight: 400;
+}
+
+h3 {
+    font-size: 25px;
+    text-align: center;
+    font-weight: 800;
+    margin: 15px auto;
+}
+
+strong {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 15px auto;
+}
+
+p {
+    display: block;
+    margin: 3px auto;
+    font-size: 15px;
+    line-height: 15px;
+}
+
+p::first-letter {
+    margin-left: 5px;
+}
+
+hr {
+    border: #7f849c solid 0.5px;
+    width: 80%;
+}
+
+img {
+    margin: 0px 15px;
+}
+img.s100{
+    width: 100%;
+}
+img.s70{
+    width: 70%;
+}
+img.s50{
+    width: 50%;
+}
+img.s40{
+    width: 40%;
+}
+img.profile{
+    height: 80px;
+    width: 80px;
+    object-fit: cover;
+    border-radius: 40px;
+}
+p.secret{
+    opacity: 0.05;
+}
+
+section {
+    margin-bottom: 10px;
+}
+
+.sectionBox{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 30px;
+}
+
+li {
+  padding-left: 40px;
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 30px;
+  margin-bottom: 15px;
+}
+
+ul.introduceUl>li:nth-child(1) { background-image: url('svgs/dim.svg'); }
+ul.introduceUl>li:nth-child(2) { background-image: url('svgs/people.svg'); }
+
+ul.introduceUl2>li:nth-child(1) { background-image: url('svgs/book.svg'); }
+ul.introduceUl2>li:nth-child(2) { background-image: url('svgs/clock.svg'); }
+
+div.profile{
+    width: 300px;
+}
+
+.center {
+    text-align: center;
+}
